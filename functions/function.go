@@ -45,4 +45,8 @@ func main() {
 	// }
 
 	// faa(fn)
+
+	// return fn
+	fn := faa()
+	fn(3)
 }
